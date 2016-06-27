@@ -22,7 +22,7 @@ register the box with RedHat credentials
 
 >$ vagrant ssh-config | grep IdentityFile | awk '{print $2}'| sed "s/\"//g"
 
->$ ssh-add /Users/veer/vagrant/rhel7.1/.vagrant/machines/default/virtualbox/private_key
+>$ ssh-add /Users/<UserName>/vagrant/rhel7.1/.vagrant/machines/default/virtualbox/private_key
 
 >$ brew install ssh-copy-id
 
